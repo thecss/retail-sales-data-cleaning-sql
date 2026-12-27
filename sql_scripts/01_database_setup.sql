@@ -36,7 +36,7 @@ discount_applied VARCHAR(50)
 SET GLOBAL local_infile=true;
 
 -- Import the raw sales records from the CSV file
-LOAD DATA LOCAL INFILE "C:/Users/workt/OneDrive/Documents/datasets/retail_sales_raw.csv"
+LOAD DATA LOCAL INFILE "/datasets/retail_sales.csv"
 INTO TABLE sales_raw
 FIELDS TERMINATED BY ','
 OPTIONALLY ENCLOSED BY '"'
