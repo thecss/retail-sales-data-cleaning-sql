@@ -1,4 +1,5 @@
 # Retail Sales - Data Cleaning (SQL) 
+Transformed 12,575 raw retail transactions into a cleaned and validated dataset, recovering 609 missing unit prices and preserving all original records
 
 ## Business Problem
 
@@ -28,7 +29,7 @@ Prepare Everyday Market's sales data for reliable business analysis by identifyi
 
 <br>
 
-## Data Quality Assessment
+## Key Findings
 
 The initial assessment of 12,575 records revealed the following:
 
